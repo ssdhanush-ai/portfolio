@@ -1,22 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="S. Sai Dhanush - Full Stack Web Developer & B.Tech CSE Student Portfolio">
 
-    <title>S. Sai Dhanush | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of S. Sai Dhanush, B.Tech Computer Science student and aspiring Full Stack Developer.">
+
+    <meta name="author" content="S. Sai Dhanush">
+
+    <title>S. Sai Dhanush | Developer Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
@@ -24,31 +30,33 @@
 
 <body>
 
-    <!-- Scroll Progress Bar -->
-    <div class="progress-bar-container">
-        <div class="progress-bar" id="progressBar"></div>
-    </div>
-
-    <!-- Custom Cursor -->
-    <div class="cursor"></div>
-    <div class="cursor-follower"></div>
-
-    <!-- Navbar -->
+    <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
         <div class="container">
 
-            <a class="navbar-brand" href="#">
-                <i class="fas fa-code"></i> Dhanush
+            <a class="navbar-brand" href="#home">
+                <span class="brand-mark">D</span>
+                Dhanush<span class="brand-dot">.</span>
             </a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <div class="d-flex align-items-center gap-3 order-lg-3">
 
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme">
+                    <i class="fa-solid fa-sun" id="themeIcon"></i>
+                </button>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
+                <!-- Mobile Menu -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-                <ul class="navbar-nav ms-auto">
+            </div>
+
+            <div class="collapse navbar-collapse order-lg-2" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
 
                     <li class="nav-item">
                         <a class="nav-link active" href="#home">Home</a>
@@ -63,11 +71,11 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#projects">Projects</a>
+                        <a class="nav-link" href="#skills">Skills</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#skills">Skills</a>
+                        <a class="nav-link" href="#projects">Projects</a>
                     </li>
 
                     <li class="nav-item">
@@ -75,80 +83,82 @@
                     </li>
 
                 </ul>
-
             </div>
+
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home">
+
+    <!-- HOME / HERO -->
+    <section class="hero-section" id="home">
 
         <div class="container">
 
             <div class="row align-items-center min-vh-100">
 
-                <div class="col-lg-6 hero-content">
+                <div class="col-lg-7">
 
-                    <span class="welcome-text">
-                        👋 Welcome To My Portfolio
-                    </span>
+                    <p class="hero-greeting">
+                        HELLO, I'M
+                    </p>
 
-                    <h1>
-                        Hi, I'm
-                        <span class="gold-text">
-                            S. Sai Dhanush
-                        </span>
+                    <h1 class="hero-title">
+                        S. Sai <span>Dhanush</span>
                     </h1>
 
-                    <h3>
-                        <span id="typing-text"></span>
-                    </h3>
+                    <h2 class="hero-subtitle">
+                        Aspiring Full Stack Developer
+                    </h2>
 
-                    <p>
-                        Passionate Full Stack Developer and
-                        B.Tech Computer Science Engineering student.
-                        I love building modern, responsive,
-                        and user-friendly web applications.
+                    <p class="hero-description">
+                        I am a B.Tech Computer Science student interested
+                        in web development and building practical
+                        applications using modern technologies.
                     </p>
 
                     <div class="hero-buttons">
 
-                        <a href="#projects" class="btn btn-gold">
+                        <a href="#projects" class="btn btn-primary-custom">
                             View Projects
+                            <i class="fa-solid fa-arrow-right ms-2"></i>
                         </a>
 
-                        <a href="resume.pdf" class="btn btn-outline-light" download>
-                            Download Resume
+                        <a href="#contact" class="btn btn-outline-custom">
+                            Contact Me
                         </a>
 
                     </div>
 
-                    <div class="hero-stats">
+                    <div class="social-links">
 
-                        <div class="stat-box">
-                            <h2>10+</h2>
-                            <span>Projects</span>
-                        </div>
+                        <a href="https://www.linkedin.com/in/s-sai-dhanush-84119b33b" target="_blank"
+                            rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
 
-                        <div class="stat-box">
-                            <h2>2+</h2>
-                            <span>Years Learning</span>
-                        </div>
 
-                        <div class="stat-box">
-                            <h2>8+</h2>
-                            <span>Technologies</span>
-                        </div>
+
+                        <a href="https://www.instagram.com/s.s_dhanushh/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
 
                     </div>
 
                 </div>
 
-                <div class="col-lg-6 text-center">
+                <div class="col-lg-5 text-center">
 
-                    <div class="image-wrapper">
+                    <div class="hero-image-wrapper">
 
-                        <img src="dhanush.jpeg" alt="Sai Dhanush" class="profile-img img-fluid">
+                        <div class="hero-image-placeholder">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <div class="hero-image-caption">
+                            <span class="status-dot"></span>
+                            Computer Science Student
+                        </div>
 
                     </div>
 
@@ -160,118 +170,102 @@
 
     </section>
 
-    <!-- About Section -->
-    <section id="about">
+
+    <!-- ABOUT -->
+
+    <section class="section-padding" id="about">
 
         <div class="container">
 
-            <div class="section-title">
-                <h2>About Me</h2>
+            <div class="section-heading">
+                <p class="section-label">GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
             </div>
 
-            <div class="about-card">
+            <div class="row justify-content-center">
 
-                <p>
+                <div class="col-lg-9">
 
-                    I am a passionate Computer Science student and
-                    aspiring Full Stack Web Developer.
+                    <div class="about-card">
 
-                    I completed my
-                    <strong>Diploma in Computer Engineering (2022–2025)</strong>
-                    and am currently pursuing
-                    <strong>B.Tech in Computer Science & Engineering
-                        (2025–2028)</strong>
-                    as a <strong>Lateral Entry Student</strong>.
+                        <p>
+                            I am S. Sai Dhanush, a B.Tech Computer Science
+                            student at Swarnandhra. I have a basic
+                            understanding of programming and web development
+                            and enjoy exploring new technologies.
+                        </p>
 
-                    I enjoy building responsive,
-                    scalable and modern web applications while
-                    continuously improving my skills in
-                    Full Stack Development,
-                    Data Structures & Algorithms,
-                    and Software Engineering.
+                        <p>
+                            I have worked with HTML, CSS, JavaScript,
+                            Node.js, Express.js, and MongoDB through
+                            practical projects. I also use AI-assisted
+                            development tools to understand code, build
+                            applications, and improve my technical skills.
+                            My interests include frontend development,
+                            backend development, and full stack web
+                            applications.
+                        </p>
 
-                </p>
+                    </div>
+
+                </div>
 
             </div>
 
         </div>
 
     </section>
-    <!-- Education Section -->
-    <section id="education" class="py-5">
+
+
+
+    <!-- EDUCATION -->
+    <section class="section-padding alternate-section" id="education">
 
         <div class="container">
 
-            <div class="section-title">
-                <h2>Education Journey</h2>
-                <p>My academic path in Computer Engineering and Computer Science.</p>
+            <div class="section-heading">
+                <p class="section-label">MY ACADEMIC BACKGROUND</p>
+                <h2>My <span>Education</span></h2>
             </div>
 
             <div class="timeline">
 
-                <!-- Diploma -->
-
                 <div class="timeline-item">
 
-                    <div class="timeline-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
+                    <div class="timeline-dot"></div>
 
                     <div class="timeline-content">
 
-                        <span class="timeline-date">
-                            2022 - 2025
+                        <span class="timeline-year">2025 - 2028</span>
+
+                        <h3>B.Tech - Computer Science Engineering</h3>
+
+                        <p>Swarnandhra</p>
+
+                        <span class="education-status">
+                            Currently Pursuing
                         </span>
-
-                        <h3>
-                            Diploma in Computer Engineering
-                        </h3>
-
-                        <p>
-
-                            Successfully completed my Diploma in
-                            Computer Engineering, gaining strong
-                            knowledge in Programming, Web Development,
-                            Database Management Systems, Computer Networks,
-                            Operating Systems, and Software Development fundamentals.
-
-                        </p>
 
                     </div>
 
                 </div>
 
-                <!-- B.Tech -->
 
                 <div class="timeline-item">
 
-                    <div class="timeline-icon">
-                        <i class="fas fa-laptop-code"></i>
-                    </div>
+                    <div class="timeline-dot"></div>
 
                     <div class="timeline-content">
 
-                        <span class="timeline-date">
-                            2025 - 2028
+                        <span class="timeline-year">2022 - 2025</span>
+
+                        <h3>Diploma - Computer Engineering</h3>
+
+                        <p>Diploma in Computer Engineering</p>
+
+                        <span class="education-status">
+                            Completed
                         </span>
-
-                        <h3>
-                            B.Tech Computer Science & Engineering
-                            <small>(Lateral Entry)</small>
-                        </h3>
-
-                        <p>
-
-                            Currently pursuing B.Tech in Computer Science &
-                            Engineering as a Lateral Entry student while
-                            strengthening my expertise in
-                            Full Stack Development,
-                            Data Structures & Algorithms,
-                            Software Engineering,
-                            Artificial Intelligence,
-                            and Cloud Technologies.
-
-                        </p>
 
                     </div>
 
@@ -283,408 +277,361 @@
 
     </section>
 
-    <!-- Projects -->
 
-    <section id="projects">
+    <!-- SKILLS -->
+    <section class="section-padding" id="skills">
 
         <div class="container">
 
-            <div class="section-title">
+            <div class="section-heading">
+                <p class="section-label">WHAT I WORK WITH</p>
+                <h2>Technical <span>Skills</span></h2>
+            </div>
 
-                <h2>Featured Projects</h2>
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="skill-card">
+
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+
+                        <h3>Frontend Development</h3>
+
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="skill-card">
+
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+
+                        <h3>Backend Development</h3>
+
+                        <div class="tech-stack">
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="skill-card">
+
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+
+                        <h3>Database</h3>
+
+                        <div class="tech-stack">
+                            <span>MongoDB</span>
+                            <span>MongoDB Atlas</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="skill-card">
+
+                        <div class="skill-icon">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+
+                        <h3>Programming Languages</h3>
+
+                        <div class="tech-stack">
+                            <span>C</span>
+                            <span>Python</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="skill-card">
+
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                        </div>
+
+                        <h3>Tools</h3>
+
+                        <div class="tech-stack">
+                            <span>VS Code</span>
+                            <span>Git</span>
+                            <span>GitHub</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="skill-card">
+
+                        <div class="skill-icon">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+
+                        <h3>Areas of Interest</h3>
+
+                        <div class="tech-stack">
+                            <span>Web Development</span>
+                            <span>Full Stack Development</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="section-padding alternate-section" id="projects">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="section-label">MY RECENT WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- PROJECT 1 -->
+                <div class="col-lg-6">
+
+                    <div class="project-card">
+
+                        <div class="project-icon">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-category">
+                                Full Stack Web Application
+                            </span>
+
+                            <h3>My Attendance Tracker</h3>
+
+                            <p>
+                                A web application designed to manage
+                                daily attendance records, calculate
+                                attendance percentages and predict
+                                future attendance.
+                            </p>
+
+                            <div class="tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Node.js</span>
+                                <span>Express.js</span>
+                                <span>MongoDB</span>
+                            </div>
+
+                            <a href="https://my-attendance-tracker-9w9c.onrender.com" target="_blank"
+                                rel="noopener noreferrer" class="project-link">
+
+                                Live Demo
+                                <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROJECT 2 -->
+                <div class="col-lg-6">
+
+                    <div class="project-card">
+
+                        <div class="project-icon">
+                            <i class="fa-solid fa-industry"></i>
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-category">
+                                Business Website
+                            </span>
+
+                            <h3>Rajeswari Industries</h3>
+
+                            <p>
+                                A business website presenting company
+                                information and its brass and Panchaloha
+                                products with a simple browsing experience.
+                            </p>
+
+                            <div class="tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Web Design</span>
+                            </div>
+
+                            <a href="https://rajeswari-industries.github.io/ri/" target="_blank"
+                                rel="noopener noreferrer" class="project-link">
+
+                                Live Website
+                                <i class="fa-solid fa-arrow-up-right-from-square ms-2"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section-padding" id="contact">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="section-label">GET IN TOUCH</p>
+                <h2>Contact <span>Me</span></h2>
+
+                <p class="section-description">
+                    Feel free to reach out for opportunities,
+                    collaborations or professional connections.
+                </p>
+            </div>
+
+            <div class="row justify-content-center g-4">
+
+                <div class="col-md-6 col-lg-4">
+
+                    <a href="mailto:samathamdhanush@gmail.com" class="contact-card">
+
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <h3>Email</h3>
+                        <p>samathamdhanush@gmail.com</p>
+
+                    </a>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-4">
+
+                    <a href="https://www.linkedin.com/in/s-sai-dhanush-84119b33b" target="_blank"
+                        rel="noopener noreferrer" class="contact-card">
+
+                        <div class="contact-icon">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+
+                        <h3>LinkedIn</h3>
+                        <p>Connect with me</p>
+
+                    </a>
+
+                </div>
+
+
+                <div class="col-md-6 col-lg-4">
+
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <a href="#home" class="footer-brand">
+                    Dhanush<span>.</span>
+                </a>
 
                 <p>
-                    Some of the projects I have built while learning
-                    Full Stack Development.
+                    Building practical projects and learning
+                    something new every day.
+                </p>
+
+                <p class="copyright">
+                    &copy; 2026 S. Sai Dhanush. All rights reserved.
                 </p>
 
             </div>
-
-            <div class="row g-4">
-
-                <!-- Project 1 -->
-
-                <div class="col-lg-4 col-md-6">
-
-                    <div class="project-card">
-
-                        <div class="project-icon">
-                            <i class="fas fa-list-check"></i>
-                        </div>
-
-                        <h3>
-                            CRUD Task Application
-                        </h3>
-
-                        <p>
-
-                            A responsive CRUD application that allows users
-                            to create, edit, update and delete tasks with
-                            database connectivity.
-
-                        </p>
-
-                        <div class="tech-stack">
-
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>MySQL</span>
-
-                        </div>
-
-                        <div class="project-buttons">
-
-                            <a href="#" class="btn btn-sm btn-gold">
-                                Live Demo
-                            </a>
-
-                            <a href="#" class="btn btn-sm btn-dark">
-                                GitHub
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Project 2 -->
-
-                <div class="col-lg-4 col-md-6">
-
-                    <div class="project-card">
-
-                        <div class="project-icon">
-                            <i class="fas fa-cloud-sun"></i>
-                        </div>
-
-                        <h3>
-                            Weather Application
-                        </h3>
-
-                        <p>
-
-                            A real-time weather application using API
-                            integration to display live weather,
-                            temperature and forecast information.
-
-                        </p>
-
-                        <div class="tech-stack">
-
-                            <span>HTML</span>
-                            <span>JavaScript</span>
-                            <span>API</span>
-
-                        </div>
-
-                        <div class="project-buttons">
-
-                            <a href="#" class="btn btn-sm btn-gold">
-                                Live Demo
-                            </a>
-
-                            <a href="#" class="btn btn-sm btn-dark">
-                                GitHub
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Project 3 -->
-
-                <div class="col-lg-4 col-md-6">
-
-                    <div class="project-card">
-
-                        <div class="project-icon">
-                            <i class="fas fa-building"></i>
-                        </div>
-
-                        <h3>
-                            Rajeswari Industries Website
-                        </h3>
-
-                        <p>
-
-                            Developed a modern responsive company website
-                            showcasing products, services and company
-                            information with a professional UI.
-
-                        </p>
-
-                        <div class="tech-stack">
-
-                            <span>Bootstrap</span>
-                            <span>HTML</span>
-                            <span>CSS</span>
-
-                        </div>
-
-                        <div class="project-buttons">
-
-                            <a href="#" class="btn btn-sm btn-gold">
-                                Live Demo
-                            </a>
-
-                            <a href="#" class="btn btn-sm btn-dark">
-                                GitHub
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-    <!-- Skills Section -->
-    <section id="skills">
-
-        <div class="container">
-
-            <div class="section-title">
-                <h2>My Skills</h2>
-                <p>Technologies and tools I use to build modern web applications.</p>
-            </div>
-
-            <div class="row g-4">
-
-                <div class="col-md-6">
-
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>HTML5</span>
-                            <span>95%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar html-bar"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>CSS3</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar css-bar"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>JavaScript</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar js-bar"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Bootstrap</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bootstrap-bar"></div>
-                        </div>
-                    </div>
-
-                </div>
-
-                <div class="col-md-6">
-
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Python</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar python-bar"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>MySQL</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar mysql-bar"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Node.js</span>
-                            <span>75%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar node-bar"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>React (Basics)</span>
-                            <span>70%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar react-bar"></div>
-                        </div>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Contact Section -->
-
-    <section id="contact">
-
-        <div class="container">
-
-            <div class="section-title">
-                <h2>Get In Touch</h2>
-                <p>Let's build something amazing together.</p>
-            </div>
-
-            <div class="contact-wrapper">
-
-                <div class="contact-card">
-
-                    <i class="fas fa-envelope"></i>
-
-                    <h4>Email</h4>
-
-                    <p>
-                        <a href="mailto:samathamdhanush@gmail.com">
-                            samathamdhanush@gmail.com
-                        </a>
-                    </p>
-
-                </div>
-
-                <div class="contact-card">
-
-                    <i class="fas fa-phone"></i>
-
-                    <h4>Phone</h4>
-
-                    <p>
-                        <a href="tel:+918978063452">
-                            Dhanush
-                        </a>
-                    </p>
-
-                </div>
-
-                <div class="contact-card">
-
-                    <i class="fab fa-linkedin"></i>
-
-                    <h4>LinkedIn</h4>
-
-                    <p>
-                        <a href="https://www.linkedin.com/in/s-sai-dhanush-84119b33b" target="_blank">
-                            Visit Profile
-                        </a>
-                    </p>
-
-                </div>
-
-                <div class="contact-card">
-
-                    <i class="fab fa-instagram"></i>
-
-                    <h4>Instagram</h4>
-
-                    <p>
-                        <a href="https://www.instagram.com/s.s_dhanushh/" target="_blank">
-                            @s.s_dhanushh
-                        </a>
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Footer -->
-
-    <footer>
-
-        <div class="container text-center">
-
-            <div class="footer-social">
-
-                <a href="https://github.com/" target="_blank">
-                    <i class="fab fa-github"></i>
-                </a>
-
-                <a href="https://www.linkedin.com/in/s-sai-dhanush-84119b33b" target="_blank">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-
-                <a href="https://www.instagram.com/s.s_dhanushh/" target="_blank">
-                    <i class="fab fa-instagram"></i>
-                </a>
-
-                <a href="mailto:samathamdhanush@gmail.com">
-                    <i class="fas fa-envelope"></i>
-                </a>
-
-            </div>
-
-            <p class="mt-4">
-
-                © 2026 S. Sai Dhanush.
-
-                All Rights Reserved.
-
-            </p>
 
         </div>
 
     </footer>
 
-    <!-- Back To Top Button -->
 
-    <button id="backToTop">
+    <!-- BACK TO TOP -->
+    <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">
 
-        <i class="fas fa-arrow-up"></i>
+        <i class="fa-solid fa-arrow-up"></i>
 
     </button>
+
+
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-    <!-- Typed Text -->
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.min.js"></script>
-
-    <!-- AOS Animation -->
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
-    <!-- Vanilla Tilt -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
-
-    <!-- Custom JavaScript -->
+    <!-- Custom JS -->
     <script src="script.js"></script>
 
 </body>
